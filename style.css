@@ -1,0 +1,169 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a;
+  padding: 1rem 2rem;
+  position: sticky; /* Keeps navbar at the top while scrolling */
+  top: 0;
+  z-index: 1000;
+}
+#intro > div {
+  background-color: #f4f4f4;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+#pricing > div {
+  background-color: #f0c1c1;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+}
+#contact > div {
+  background-color: #f4f4f4; /* 0.6.6 */
+  padding: 20px; /* 0.6.3 */
+  border: 1px solid #ddd;
+}
+.navlogo {
+  color: #ffffff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+.navlinks {
+  list-style: none;
+  display: flex;
+  gap: 2rem; /* Creates clean spacing between links */
+}
+.navlinks a {
+  text-decoration: none;
+  color: #cccccc;
+  font-size: 1rem;
+  font-weight: 500;
+  transition:
+    color 0.3s ease,
+    transform 0.2s ease;
+  display: inline-block;
+}
+.navlinks a:hover {
+  color: #00adb5; /* Modern cyan highlight */
+  transform: translateY(-2px); /* Subtle lift animation */
+}
+.form * {
+  box-sizing: border-box; /* Ensures padding doesn't break layout width */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.form {
+  max-width: 500px;
+  margin: 2rem auto;
+  padding: 2.5rem;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+.form label {
+  margin-bottom: 0.5rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #555555;
+}
+.form input[type="text"],
+.form input[type="email"] {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  color: #333333;
+  background-color: #f9f9f9;
+  border: 1px solid #dddddd;
+  border-radius: 6px;
+  transition: all 0.3s ease; /* Smooth glide on interaction */
+  outline: none;
+}
+.form input:focus,
+.form input:focus {
+  border-color: #0066cc;
+  background-color: #ffffff;
+  box-shadow: 0 0 0 3px rgba(0, 102, 204, 0.15);
+}
+.form .submit-btn {
+  width: 100%;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ffffff;
+  background-color: #0066cc;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.form .submit-btn:hover {
+  background-color: #0052a3;
+}
+.form .submit-btn:active {
+  background-color: #003d7a;
+}
+.main {
+  display: flex;
+  gap: 5px;
+  margin-top: 5px;
+  min-height: 350px;
+}
+aside {
+  width: 30%;
+  background-color: #ffe8b0;
+  padding: 20px;
+  border: 1px solid black;
+}
+aside h2 {
+  text-align: center;
+}
+
+aside ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+aside li {
+  margin: 15px 0;
+}
+
+aside a {
+  text-decoration: none;
+  color: #333;
+}
+
+aside a:hover {
+  color: blue;
+}
+main {
+  width: 70%;
+  background-color: #ffe8b0;
+  padding: 25px;
+  border: 1px solid black;
+}
+
+main h2 {
+  text-align: center;
+}
+
+main p {
+  line-height: 1.7;
+}
+
+footer {
+  background-color: #1a1a1a;
+  color: #ffffff;
+  padding: 20px;
+  text-align: center;
+}
