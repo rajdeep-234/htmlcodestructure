@@ -1,0 +1,19 @@
+*{
+    margin:0;
+    padding: 0;
+}
+.container{
+    background-color: blueviolet;
+    border: 3px solid brown;
+    margin: 500px;
+    padding: 20px 10px;
+}
+.web{
+    color: rgb(7, 36, 149);
+}
+#container-fluid{
+    background-color: rgb(27, 195, 35);
+    border: 3px solid rgb(228, 135, 135);
+    margin: 400px;
+    padding: 30px 10px;
+}

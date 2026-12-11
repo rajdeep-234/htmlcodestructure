@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Student CRUD App</title>
+
+    <link rel="stylesheet" href="./bootstrap/css/crud.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h2>Student CRUD App</h2>
+
+        <form id="studentForm">
+
+            <input type="hidden" id="studentId">
+
+            <input
+                type="text"
+                id="name"
+                placeholder="Enter Name"
+                required
+            >
+
+            <input
+                type="number"
+                id="age"
+                placeholder="Enter Age"
+                min="1"
+                required
+            >
+
+            <input
+                type="text"
+                id="course"
+                placeholder="Enter Course"
+                required
+            >
+
+            <button type="submit" id="saveBtn">
+                Save
+            </button>
+
+        </form>
+
+        <p id="message" role="status"></p>
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Age</th>
+                        <th>Course</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="studentTable">
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <script src="./js/crud.js"></script>
+
+</body>
+</html>

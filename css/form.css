@@ -1,0 +1,39 @@
+.container{
+    width: 50%;
+    height: 100px;
+    background-color: aqua;
+    /* transition is the shorthand type of four transition parametres->transition-property,transition-duration,transition-timing-duration,transition-delay.
+    multiple transition-property can be added*/
+    transition: width 4s ease 2s,background-color 4s ease 2s;
+
+}
+.container:hover{
+    width: 800px;
+    background-color: red;
+}
+.flex-container{
+    background-color: rgb(0, 255, 94);
+}
+.row-flex{
+    background-color: cadetblue;
+    display: flex;
+    flex-wrap: wrap;
+    row-gap: 30px;
+    column-gap: 30px;
+}
+.row-grid{
+    background-color: cadetblue;
+    display: grid;
+    grid-template-columns: repeat(4,340px);
+    gap: 30px;
+}
+.child-flex{
+    background-color: antiquewhite;
+}
+.grid-container{
+    background-color: rgb(201, 227, 174);
+    margin: 20px;
+}
+.child-grid{
+    background-color: rgb(246, 196, 179);
+}

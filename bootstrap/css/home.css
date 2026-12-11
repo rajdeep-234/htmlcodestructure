@@ -1,0 +1,25 @@
+.custom-btn{
+    border-radius: 40%;
+}
+.container-fluid{
+    background-color: aqua;
+}
+.container{
+    background-color: #da1232;
+    width: 70%;
+}
+.container p{
+    font-weight: 500;
+    color: yellow;
+    /* overflow: auto; */
+}
+.container-sm{
+    background-color: burlywood;
+    color: deeppink;
+    font-weight: 600;
+}
+.container-md{
+    background-color: rgb(135, 222, 145);
+    color: deeppink;
+    font-weight: 600;
+}

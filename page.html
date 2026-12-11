@@ -5,15 +5,17 @@
     <meta charset="UTF-8"><!--It is the metadata about the encoding of HTML Document as UTF-8-->
     <meta name="viewport" content="width=device-width, initial-scale=1.0"><!--For the responsive design dimensions can be controlled and initial-scale level is 1.0 or it takes the whole window-->
     <title>Document</title><!--Title of the webpage-->
+    
+    <link rel="stylesheet" href="./page.css">
 </head>
 <body>
     <!--Decending order of heading-->
-    <h1>Welcome to Webskitters Academy</h1>
+    <!-- <h1>Welcome to Webskitters Academy</h1>
     <h2>Welcome to Webskitters Academy</h2>
     <h3>Welcome to Webskitters Academy</h3>
     <h4>Welcome to Webskitters Academy</h4>
     <h5>Welcome to Webskitters Academy</h5>
-    <h6>Welcome to Webskitters Academy</h6>
+    <h6>Welcome to Webskitters Academy</h6> -->
     <!--Home page-->
     <h1>This is my home page</h1>
     <!--Hyperlink for go to about page-->
@@ -28,11 +30,25 @@
             </ul>
         </nav>
     </header>
-    <form action="about.html" method="post" enctype="multipart/form-data"><!--encrypted form-data for submission-->
-        <label for="name">Name:</label>
-        <input type="text" name="name" id="name">
-        <label for="email">Email:</label>
-        <input type="email" name="email">
+    <form class="form" action="about.html" method="post">
+        <label for="Numbertype">Enter Number</label>
+        <input type="number" name="Numbertype" id="Numbertype">
+        <button type="submit" id="isevenbtn">Check Even/Odd</button>
     </form>
-</body>
+    <p id="into"></p>
+    <form class="form" action="about.html" method="post">
+        <label for="Numberforfactorial">Enter Number:</label>
+        <input type="number" name="Numberforfactorial" id="Numberforfactorial">
+        <button type="submit" id="factbtn">Factorial</button>
+    </form>
+    <p id="fact"></p>
+    <form class="form" action="about.html" method="post">
+        <h3 id="heading">Age Calculator</h3>
+        <label for="birthdate">DOB:</label>
+        <input type="date" name="birthdate" id="birthdate">
+        <button type="submit" id="agebtn">Calculate Age</button>
+    </form>
+    <h3 id="age"></h3>
+    <script type="module" src="./js/page.js"></script>
+  </body>
 </html>
